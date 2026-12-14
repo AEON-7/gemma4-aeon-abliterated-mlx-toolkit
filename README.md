@@ -226,4 +226,4 @@ Milestones unlock bigger work: reaching **500 paid supporters** will fund fine-t
 
 ## License & responsibility
 
-Inherits the [Gemma license](https://ai.google.dev/gemma/terms). These are **uncensored** models — downstream safety and legal responsibility rest entirely with the operator; see the **Arbitration Clause** on each model card before use. Quantized by AEON-7 on Apple Silicon (MacBook Pro M4 Pro, 48 GB); recipe designed + adversarially validated with AI-engineering assistance from Anthropic.
+Inherits the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0). These are **uncensored** models — downstream safety and legal responsibility rest entirely with the operator; see the **Arbitration Clause** on each model card before use. Quantized by AEON-7 on Apple Silicon (MacBook Pro M4 Pro, 48 GB); recipe designed + adversarially validated with AI-engineering assistance from Anthropic.
